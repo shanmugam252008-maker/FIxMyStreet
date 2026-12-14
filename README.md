@@ -8,7 +8,7 @@ The platform is designed for issues such as potholes, uncollected garbage, damag
 
 ---
 
-## Table of Contents
+## Table of Contents 
 
 - Problem
 - Features
