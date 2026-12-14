@@ -1,6 +1,7 @@
 # FixMyStreet
 
 **Report Locally. Escalate Automatically. Resolve Transparently.**
+## Features - Login - Register - Report Issues - Track Complaints
 
 FixMyStreet is a full-stack MERN civic issue reporting platform that helps citizens report local infrastructure problems, routes complaints to the appropriate local authorities, and tracks progress transparently until resolution.
 
